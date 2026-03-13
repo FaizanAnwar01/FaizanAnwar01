@@ -2,7 +2,7 @@
   <img align="right" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmFza3dkemUyNmM2Z2Yxc3ZydHg2YWwzbmU2cWF6dG81Y3Z2OXI3dyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/077i6AULCXc0FKTj9s/giphy.gif" width="300" />
   
   # 👋 Hi, I'm Muhammad Faizan Anwar  
-  🔐 **Pentester | Security Researcher | Bug Bounty Hunter**  
+  **Pentester | Security Researcher | Bug Bounty Hunter**  
 
   - 🌱 Currently developing **security tools** for pen testing & Web3/DApp security  
   - 🔭 Working on **Fortis Security**  
@@ -47,13 +47,13 @@
 <br>
 
 ---
-## 📊 GitHub Stats:
+## GitHub Stats:
 
 ![Faizan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=FaizanAnwar01&show_icons=true&hide_title=true&count_private=true)
 
 ---
 
-##  Most Used Languages:
+## Most Used Languages:
 
 ![Faizan's Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=FaizanAnwar01&layout=compact)
 
