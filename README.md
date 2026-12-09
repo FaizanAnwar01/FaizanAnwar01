@@ -16,7 +16,8 @@
 [![LinkedIn](https://img.icons8.com/color/48/000000/linkedin.png)](www.linkedin.com/in/imfaizananwar)  [![Instagram](https://img.icons8.com/color/48/000000/instagram-new.png)](https://www.instagram.com/faizan_anwar._)  [![Medium](https://img.icons8.com/color/48/000000/medium-logo.png)](https://medium.com/@mfaizananwar)  
 
 ---
-
+## Open source
+- [Artemis](https://github.com/CERT-Polska/Artemis) (CERT Polska): merged PR, Fixed a bug that kept the LFI detector from recognizing Windows files and expanded its indicators ([#2667](https://github.com/CERT-Polska/Artemis/pull/2667))
 
 ##  Tech Stack & Tools:
 
